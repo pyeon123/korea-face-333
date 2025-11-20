@@ -1,0 +1,123 @@
+/* style.css */
+
+body {
+    font-family: Arial, sans-serif;
+    [cite_start]background: #f7f7f7; /* [cite: 62] */
+    text-align: center;
+    padding: 20px;
+}
+h2 { 
+    color: #333; 
+    font-weight: 700; 
+    margin-bottom: 6px; [cite_start]/* [cite: 62, 63] */
+}
+.quiz-card {
+    background: #fff;
+    padding: 18px;
+    margin: 16px auto;
+    border-radius: 12px; [cite_start]/* [cite: 63] */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08); [cite_start]/* [cite: 64] */
+    max-width: 520px;
+}
+.prompt { 
+    color: #555; 
+    font-size: 14px; 
+    margin-bottom: 6px; [cite_start]/* [cite: 64, 65] */
+}
+.question-box {
+    font-size: 26px;
+    /* 문제 글자 크기(조금 작게) */
+    font-weight: 700;
+    color: #222;
+    margin: 10px 0 18px 0; [cite_start]/* [cite: 66] */
+    /* 문제와 보기 간격 여백 */
+}
+#quiz-img {
+    width: 100%; [cite_start]/* [cite: 67, 68] */
+    max-height: 260px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    display: none; [cite_start]/* [cite: 68, 69] */
+    /* 초기 숨김 — image가 있으면 보임 */
+}
+.option-row {
+    display: flex; [cite_start]/* [cite: 69, 70] */
+    justify-content: space-between;
+    align-items: center;
+    margin: 8px 0;
+}
+.answer-btn {
+    flex: 1; [cite_start]/* [cite: 70, 71] */
+    margin: 0 6px;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    background: #87cefa;
+    cursor: pointer;
+    transition: 0.18s; [cite_start]/* [cite: 71, 72] */
+}
+.answer-btn:hover { 
+    background: #4682b4; 
+    color: #fff; [cite_start]/* [cite: 72, 73] */
+}
+.sound-btn {
+    background: #ffb347;
+    border: none;
+    padding: 10px 12px;
+    border-radius: 8px; [cite_start]/* [cite: 73, 74] */
+    cursor: pointer;
+    margin-left: 6px;
+}
+.sound-btn:hover { 
+    background: #ff8c00; 
+    color: #fff; [cite_start]/* [cite: 74, 75] */
+}
+.result {
+    margin-top: 14px;
+    font-size: 18px;
+    font-weight: 700;
+    min-height: 24px; [cite_start]/* [cite: 75, 76] */
+}
+#nextBtn {
+    display: none;
+    margin-top: 12px;
+    padding: 10px 16px;
+    background: #90ee90; [cite_start]/* [cite: 76, 77] */
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 700;
+}
+#nextBtn:hover { 
+    background: #2e8b57; 
+    color: #fff; [cite_start]/* [cite: 77, 78] */
+}
+.small {
+    font-size: 13px;
+    color: #666;
+    margin-top: 8px; [cite_start]/* [cite: 78, 79] */
+}
+
+/* minimal-button 스타일 (원본 HTML 하단에서 가져옴) */
+.minimal-button {
+    display: inline-block; [cite_start]/* [cite: 107] */
+    padding: 20px 40px; 
+    /* 기존 10px 20px → 2배 */
+    background-color: white;
+    color: #333; [cite_start]/* [cite: 107, 108] */
+    border: 1px solid #ccc;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 80px; [cite_start]/* [cite: 108, 109] */
+    /* 기존 40px → 2배 */
+    font-size: 30px; [cite_start]/* [cite: 109, 110] */
+    /* 기존 15px → 2배 */
+    font-weight: normal;
+    transition: all 0.3s ease; [cite_start]/* [cite: 110, 111] */
+}
+.minimal-button:hover {
+    background-color: #f0f0f0;
+    border-color: #aaa; [cite_start]/* [cite: 111] */
+}
